@@ -6,8 +6,8 @@
   <a href="https://github.com/Marukooh/Custom-Axiom-Bracelet/actions/workflows/build.yml"><img alt="Build" src="https://github.com/Marukooh/Custom-Axiom-Bracelet/actions/workflows/build.yml/badge.svg"></a>
   <a href="https://github.com/Marukooh/Custom-Axiom-Bracelet/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Marukooh/Custom-Axiom-Bracelet?label=release&color=d4a64a"></a>
   <a href="https://www.nexusmods.com/crimsondesert/mods/4165"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus%20Mods-Custom%20Axiom%20Bracelet-d98f40"></a>
-  <img alt="Game version" src="https://img.shields.io/badge/Crimson%20Desert-2.06.00-8a1c1c">
-  <img alt="Mod manager" src="https://img.shields.io/badge/DMM-5.3.0-3b5b7a">
+  <img alt="Game version" src="https://img.shields.io/badge/Crimson%20Desert-2.07.00-8a1c1c">
+  <img alt="Mod manager" src="https://img.shields.io/badge/DMM-5.6.0-3b5b7a">
   <img alt="Platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20(Proton)%20%7C%20Steam%20Deck-supported-2f6b3a">
 </p>
 
@@ -44,8 +44,8 @@ that happens. Stats, the two passives and the Quality of Life card are not Abyss
 Game 2.06.00 gives Metal Magnet to all three bracelets by default. The Utility card now offers Restriction Immunity alongside the three utility buffs.
 
 ## Requirements
-- Crimson Desert **2.06.00**.
-- [Definitive Mod Manager](https://www.nexusmods.com/crimsondesert/mods/633) **5.3.0** or newer (the first DMM that reads the 2.06.00 item table).
+- Crimson Desert **2.07.00**.
+- [Definitive Mod Manager](https://www.nexusmods.com/crimsondesert/mods/633) **5.6.0** or newer (the DMM made for game 2.07.00).
 - Optional: the **Charting the Unknown** DLC for the Underwater card.
 - **Linux / Steam Deck:** add `winmm=n,b` to your launch options, e.g.
   `WINEDLLOVERRIDES="winmm=n,b" %command%`.
