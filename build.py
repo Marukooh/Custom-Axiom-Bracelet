@@ -14,7 +14,7 @@ import zipfile
 from pathlib import Path
 
 VERSION = "2.07.03"  # mod version = game version it is validated for (2.04.08b for a second release)
-GAME = "2.07.03"
+GAME = VERSION.rstrip("abcdefghijklmnopqrstuvwxyz")
 NAME = "Custom Axiom Bracelet"
 AUTHOR = "Marukooh"
 ROOT = Path(__file__).resolve().parent

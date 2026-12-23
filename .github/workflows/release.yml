@@ -74,7 +74,7 @@ jobs:
           CHANGELOG: ${{ inputs.changelog }}
         run: |
           set -euo pipefail
-          printf '%s\n\nFor Crimson Desert 2.07.03 with DMM 5.6.4+ (the first DMM that supports game 2.07.03). Import the zip in DMM: seven cards, tick the options you want and Mount. Linux/Steam Deck: add `winmm=n,b` to WINEDLLOVERRIDES.\n' "$CHANGELOG" > notes.md
+          printf '%s\n\nFor Crimson Desert %s with the latest DMM. Import the zip in DMM: seven cards, tick the options you want and Mount. Linux/Steam Deck: add `winmm=n,b` to WINEDLLOVERRIDES.\n' "$CHANGELOG" "${VERSION%[a-z]}" > notes.md
           gh release create "v$VERSION" "$PACKAGE" --title "Custom Axiom Bracelet $VERSION" --notes-file notes.md --target "$GITHUB_SHA"
 
       - name: Upload to Nexus Mods
