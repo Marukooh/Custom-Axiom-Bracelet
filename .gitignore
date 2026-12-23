@@ -1,3 +1,4 @@
 release/
 __pycache__/
 *.tmp
+nexus-description-backup.txt

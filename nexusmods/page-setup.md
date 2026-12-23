@@ -9,7 +9,7 @@ through the **Release** GitHub workflow.
 ## Page fields
 - **Name:** `Custom Axiom Bracelet`
 - **Summary:** `nexusmods/short-description.txt`
-- **Description:** `nexusmods/full-description.bbcode.txt` (BBCode editor)
+- **Description:** `nexusmods/full-description.bbcode.txt`, sent automatically by the GitHub workflows (**Release**, or **Update Nexus Mods description**); hand edits on the page are overwritten
 - **Category:** Cheats and God items (or Gameplay)
 - **Tags:** Cheating, Gameplay, Quality of Life, Items, Overpowered
 - **Version:** `2.07.03` (mod version = game version it is validated for, like the author's other mods)
